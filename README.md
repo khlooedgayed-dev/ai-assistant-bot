@@ -1,4 +1,3 @@
-# ai-assistant-bot
 # AI Assistant Bot
 
 A self-hosted personal AI assistant that automates daily routines, manages system tasks, and integrates with your favorite platforms.
